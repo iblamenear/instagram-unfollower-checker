@@ -14,7 +14,7 @@ Aplikasi web sederhana untuk mengecek siapa yang tidak follow back kamu di Insta
 
 ## 🚀 Demo
 
-[**Coba Sekarang →**](https://username.github.io/repo-name)
+[**Coba Sekarang →**](https://iblamenear.github.io/instagram-unfollower-checker/)
 
 ## 📖 Cara Penggunaan
 
