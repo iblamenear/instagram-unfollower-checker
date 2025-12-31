@@ -1,0 +1,10 @@
+# Sample files for testing
+sample/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
